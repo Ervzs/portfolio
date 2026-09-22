@@ -352,7 +352,7 @@ h3 {
 }
 .credential-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 28px;
 }
 .credential {
@@ -365,6 +365,7 @@ h3 {
   justify-content: space-between;
   overflow: hidden;
   cursor: default;
+  min-width: 0;
 }
 .credential[href] {
   cursor: pointer;
@@ -510,7 +511,7 @@ footer p {
     height: 85px;
   }
   .credential-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
   .credential {
@@ -526,5 +527,19 @@ footer p {
   .credential p {
     margin-top: 14px;
     font-size: 0.7rem;
+  }
+}
+@media (max-width: 560px) {
+  .credential-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .credential {
+    height: 235px;
+    padding: 18px;
+  }
+  .credential-media,
+  .credential > img {
+    height: 150px;
   }
 }
