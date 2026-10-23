@@ -1,16 +1,5 @@
 const projects = [
   {
-    title: 'Just Cars',
-    image: 'assets/project-images/just-cars.png',
-    description:
-      'A searchable catalog of 2,280 cars from 2000 to today, with Wikipedia photos, EPA fuel economy and 3D models you can rotate.',
-    tags: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
-    links: [
-      { label: 'Visit site', href: 'https://ervzs.github.io/just-cars/' },
-      { label: 'GitHub', href: 'https://github.com/Ervzs/just-cars' },
-    ],
-  },
-  {
     title: 'e-Xtract',
     image: 'assets/project-images/extract.jpg',
     description:
@@ -49,6 +38,17 @@ const projects = [
     description:
       'This website provides details for the CS Expo, an event where computer science students present their thesis projects.',
     tags: ['Next.js', 'Typescript', 'Tailwind'],
+  },
+  {
+    title: 'Just Cars',
+    image: 'assets/project-images/just-cars.png',
+    description:
+      'A searchable catalog of 2,280 cars from 2000 to today, with Wikipedia photos, EPA fuel economy and 3D models you can rotate.',
+    tags: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
+    links: [
+      { label: 'Visit site', href: 'https://ervzs.github.io/just-cars/' },
+      { label: 'GitHub', href: 'https://github.com/Ervzs/just-cars' },
+    ],
   },
   {
     title: 'Ervirus',
