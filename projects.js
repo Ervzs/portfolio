@@ -1,16 +1,5 @@
 const projects = [
   {
-    title: 'e-Xtract',
-    image: 'assets/project-images/extract.jpg',
-    description:
-      'Our college thesis. Detects valuable e-waste components in real time with a YOLOv11 model fine-tuned on a custom dataset, built with a 4-person team.',
-    tags: ['YOLOv11', 'Roboflow', 'Flutter', 'Flask', 'TensorFlow Lite'],
-    links: [
-      { label: 'Visit site', href: 'https://ervzs.github.io/eXtract-web/' },
-      { label: 'GitHub', href: 'https://github.com/Ervzs/eXtract-web' },
-    ],
-  },
-  {
     title: 'Just Cars',
     image: 'assets/project-images/just-cars.png',
     description:
@@ -19,6 +8,17 @@ const projects = [
     links: [
       { label: 'Visit site', href: 'https://ervzs.github.io/just-cars/' },
       { label: 'GitHub', href: 'https://github.com/Ervzs/just-cars' },
+    ],
+  },
+  {
+    title: 'e-Xtract',
+    image: 'assets/project-images/extract.jpg',
+    description:
+      'Our college thesis. Detects valuable e-waste components in real time with a YOLOv11 model fine-tuned on a custom dataset, built with a 4-person team.',
+    tags: ['YOLOv11', 'Roboflow', 'Flutter', 'Flask', 'TensorFlow Lite'],
+    links: [
+      { label: 'Visit site', href: 'https://ervzs.github.io/eXtract-web/' },
+      { label: 'GitHub', href: 'https://github.com/Ervzs/eXtract-web' },
     ],
   },
   {
