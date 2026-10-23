@@ -1,10 +1,21 @@
 const projects = [
   {
+    title: 'e-Xtract',
+    image: 'assets/project-images/extract.jpg',
+    description:
+      'Our college thesis. Detects valuable e-waste components in real time with a YOLOv11 model fine-tuned on a custom dataset, built with a 4-person team.',
+    tags: ['YOLOv11', 'Roboflow', 'Flutter', 'Flask', 'TensorFlow Lite'],
+    links: [
+      { label: 'Visit site', href: 'https://ervzs.github.io/eXtract-web/' },
+      { label: 'GitHub', href: 'https://github.com/Ervzs/eXtract-web' },
+    ],
+  },
+  {
     title: 'Just Cars',
     image: 'assets/project-images/just-cars.png',
     description:
       'A searchable catalog of 2,280 cars from 2000 to today, with Wikipedia photos, EPA fuel economy and 3D models you can rotate.',
-    tags: ['React', 'TypeScript', 'Vite', 'Tailwind'],
+    tags: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
     links: [
       { label: 'Visit site', href: 'https://ervzs.github.io/just-cars/' },
       { label: 'GitHub', href: 'https://github.com/Ervzs/just-cars' },
@@ -22,11 +33,15 @@ const projects = [
     ],
   },
   {
-    title: 'e-Xtract',
-    image: 'assets/project-images/extract.png',
+    title: 'Lineage',
+    image: 'assets/project-images/lineage.jpg',
     description:
-      'This college thesis project is a mobile app that identifies valuable electronic waste components using a custom YOLOv11 object-detection model.',
-    tags: ['Firebase', 'Flutter', 'YOLOv11 AI Model'],
+      'A text-only incremental game. Guide one line of life from the first cells to early humans, and survive the disaster that ends each stage.',
+    tags: ['React', 'TypeScript', 'Vite'],
+    links: [
+      { label: 'Play game', href: 'https://ervzs.github.io/lineage/' },
+      { label: 'GitHub', href: 'https://github.com/Ervzs/lineage' },
+    ],
   },
   {
     title: 'CS Expo',
@@ -54,8 +69,8 @@ const projects = [
     title: 'Smarty Ratty',
     image: 'assets/project-images/smarty-ratty.png',
     description:
-      'An AI-powered Python simulation where a virtual mouse learns to solve mazes through continuous interaction.',
-    tags: ['Python', 'AI'],
+      'A Q-learning agent that learns the shortest path through a maze from zero, with a live Pygame view of training.',
+    tags: ['Python', 'NumPy', 'Pygame'],
     links: [{ label: 'GitHub', href: 'https://github.com/Ervzs/Smarty-Ratty' }],
   },
   {
