@@ -179,15 +179,16 @@ h1 {
   font-weight: 700;
 }
 .hero-notes {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
   border-top: 1px solid var(--ink);
 }
 .hero-notes p {
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 16px;
   margin: 0;
-  padding: 13px 0;
+  padding: 10px 0;
   border-bottom: 1px solid var(--ink);
 }
 .hero-notes span {
