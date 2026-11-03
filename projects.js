@@ -1,10 +1,10 @@
 const projects = [
   {
     title: 'e-Xtract',
-    image: 'assets/project-images/extract.jpg',
+    image: 'assets/project-images/extract.png',
     description:
-      'Our college thesis. Detects valuable e-waste components in real time with a YOLOv11 model fine-tuned on a custom dataset, built with a 4-person team.',
-    tags: ['YOLOv11', 'Roboflow', 'Flutter', 'Flask', 'TensorFlow Lite'],
+      'Our college thesis. Finds the parts inside an opened device and shows how to remove each one, using four YOLOv11 models that run fully in your browser. Built with a 4-person team.',
+    tags: ['YOLOv11', 'React', 'TypeScript', 'ONNX Runtime Web'],
     links: [
       { label: 'Visit site', href: 'https://ervzs.github.io/eXtract-web/' },
       { label: 'GitHub', href: 'https://github.com/Ervzs/eXtract-web' },
@@ -14,8 +14,8 @@ const projects = [
     title: 'CareerPipeline',
     image: 'assets/project-images/career-pipeline.png',
     description:
-      'A job application tracker with a drag-and-drop Kanban board, activity timeline and dashboard. Secure token auth, 220+ automated tests and CI.',
-    tags: ['Django REST', 'React', 'PostgreSQL', 'TypeScript'],
+      'A job application tracker with a Kanban board of stages, from Interested to Offer. Includes a browser extension that saves jobs from job pages, plus token auth and automated tests.',
+    tags: ['Django REST', 'React', 'PostgreSQL', 'TypeScript', 'Browser Extension'],
     links: [
       { label: 'Visit site', href: 'https://career-pipeline-fawn.vercel.app/' },
       { label: 'GitHub', href: 'https://github.com/Ervzs/CareerPipeline' },
@@ -31,6 +31,22 @@ const projects = [
       { label: 'Play game', href: 'https://ervzs.github.io/lineage/' },
       { label: 'GitHub', href: 'https://github.com/Ervzs/lineage' },
     ],
+  },
+  {
+    title: 'Higher Lower',
+    image: 'assets/project-images/higher-lower.jpg',
+    description:
+      'A 1 vs 1 realtime number guessing game. Hide a number, race to guess your friend’s, and climb the leaderboard.',
+    tags: ['Django Channels', 'React', 'PostgreSQL', 'WebSockets'],
+    links: [{ label: 'GitHub', href: 'https://github.com/Ervzs/higher-lower' }],
+  },
+  {
+    title: 'NEAT Racer',
+    image: 'assets/project-images/neat-racer.png',
+    description:
+      '30 2D cars learn to drive a track generation by generation, each steered by its own neural network evolved with NEAT.',
+    tags: ['Python', 'NEAT-Python', 'Pygame'],
+    links: [{ label: 'GitHub', href: 'https://github.com/Ervzs/neat-racer' }],
   },
   {
     title: 'CS Expo',

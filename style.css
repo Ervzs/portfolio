@@ -247,7 +247,7 @@ h3 {
   width: 100%;
   height: clamp(260px, 55vw, 460px);
   object-fit: cover;
-  object-position: left top;
+  object-position: center;
   background: var(--ink);
   user-select: none;
   -webkit-user-drag: none;
@@ -574,4 +574,7 @@ footer p {
   .credential > img {
     height: 150px;
   }
+}
+.project-card > img[src*="career-pipeline"] {
+  object-position: left top;
 }
