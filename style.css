@@ -195,7 +195,7 @@ h1 {
 }
 .hero-notes p {
   display: grid;
-  grid-template-columns: 96px 1fr;
+  grid-template-columns: 130px 1fr;
   gap: 16px;
   margin: 0;
   padding: 10px 0;
@@ -203,6 +203,7 @@ h1 {
 }
 .hero-notes span {
   font-weight: 700;
+  white-space: nowrap;
 }
 .hero-aside {
   width: 100%;
