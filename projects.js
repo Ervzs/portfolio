@@ -11,6 +11,13 @@ const projects = [
     ],
   },
   {
+    title: 'Flash Docs',
+    image: 'assets/project-images/flash-docs.png',
+    description:
+      'Built a full-stack flashcard generator using React, Django, and PostgreSQL that extracts text from uploaded PDF and Markdown files to generate question-and-answer flashcards using an integrated Ollama LLM model.',
+    tags: ['Django', 'React', 'PostgreSQL', 'Ollama'],
+  },
+  {
     title: 'CareerPipeline',
     image: 'assets/project-images/career-pipeline.png',
     description:
